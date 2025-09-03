@@ -1,0 +1,29 @@
+[
+  {
+    "vendor": "East Repair Inc.",
+    "invoice_number": "1912",
+    "invoice_date": "2019-02-11",
+    "due_date": "2019-02-26",
+    "total": 154.06,
+    "source_file": "invoice-template-us-classic-blue-750px.png",
+    "days_until_due": -2381
+  },
+  {
+    "vendor": "East Repair Inc.",
+    "invoice_number": "us-001",
+    "invoice_date": "2019-02-11",
+    "due_date": "2019-02-26",
+    "total": 154.06,
+    "source_file": "invoice-template-us-classic-green-750px.png",
+    "days_until_due": -2381
+  },
+  {
+    "vendor": "Amazon",
+    "invoice_number": "INV-0012",
+    "invoice_date": "2025-08-20",
+    "due_date": "2025-09-05",
+    "total": 2450.0,
+    "source_file": "synthetic_INV-0012.png",
+    "days_until_due": 2
+  }
+]
