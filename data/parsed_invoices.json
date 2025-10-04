@@ -6,7 +6,7 @@
     "due_date": "2019-02-26",
     "total": 154.06,
     "source_file": "invoice-template-us-classic-blue-750px.png",
-    "days_until_due": -2381
+    "days_until_due": -2382
   },
   {
     "vendor": "East Repair Inc.",
@@ -15,7 +15,7 @@
     "due_date": "2019-02-26",
     "total": 154.06,
     "source_file": "invoice-template-us-classic-green-750px.png",
-    "days_until_due": -2381
+    "days_until_due": -2382
   },
   {
     "vendor": "Amazon",
@@ -24,6 +24,6 @@
     "due_date": "2025-09-05",
     "total": 2450.0,
     "source_file": "synthetic_INV-0012.png",
-    "days_until_due": 2
+    "days_until_due": 1
   }
 ]

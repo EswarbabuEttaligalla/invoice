@@ -1,3 +1,16 @@
+# Performance & Time Complexity
+
+This notebook includes code to measure the performance of invoice OCR, parsing, and query answering. Example timings are printed in the notebook.
+
+**Time Complexity Overview:**
+- **OCR and Parsing:** O(N * P), where N = number of invoice files, P = pages per file.
+- **Field Extraction:** O(T), where T = total number of text records.
+- **Query Answering:** O(M), where M = number of invoices in memory (usually fast).
+
+**How to Measure:**
+- Run the performance cell in the notebook to see timing for OCR/parsing and answering a sample query.
+
+This helps you understand how the chatbot scales with more invoices and how quickly it can answer questions.
 # Invoice OCR + Gemini Chatbot
 
 ## Setup
